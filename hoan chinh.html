@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gốm Sứ Chu Đậu - Demo Responsive</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@30…00;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .top-bar {
+            background: #5d4037;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+
+        .top-menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        /* Header */
+        .header {
+            background: #f7f3e9;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 80px;
+        }
+
+        .logo-text {
+            margin-left: 10px;
+            color: #000;
+
+        }
+
+        .logo-text h2 {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Search bar */
+        .search-bar {
+            display: flex;
+            width: 50%;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-right: none;
+        }
+
+        .search-bar button {
+            padding: 12px 15px;
+            background: white;
+            border: 1px solid #ccc;
+            cursor: pointer;
+        }
+
+        /* Hotline */
+        .hotline {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .phone-icon {
+            font-size: 30px;
+            margin-right: 10px;
+            color: goldenrod;
+        }
+
+        .phone-number {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Cart */
+        .cart {
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        /* Main menu */
+        .main-menu {
+            background: black;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .main-menu a {
+            color: yellow;
+            margin: 0 25px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            float:left;
+        }
+    </style>
+</head>
+</style>
+<style>
+    :root {
+        --max-width: 1200px;
+        --accent: #b89a63;
+        /* gold */
+        --muted: #f5f1ec;
+        --text: #2b2b2b;
+        --soft: #eee8e0;
+    }
+
+    * {
+        box-sizing: border-box
+    }
+
+    body {
+        font-family: Montserrat, system-ui, Arial, sans-serif;
+        color: var(--text);
+        margin: 0;
+        background: #fff
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none display: flex;
+        justify: right;
+
+    }
+
+    /* container */
+    .container {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 0 16px
+    }
+
+    .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0
+    }
+
+    .logo {
+        font-family: 'Playfair Display', serif;
+        font-size: 20px;
+        letter-spacing: 1px
+    }
+
+    nav ul {
+        display: flex;
+        gap: 18px;
+        list-style: none;
+        padding: 0;
+        margin: 0
+    }
+
+    nav a {
+        color: #fff;
+        padding: 8px 6px;
+        border-radius: 6px
+    }
+
+    .cta {
+        background: var(--accent);
+        color: #fff;
+        padding: 8px 14px;
+        border-radius: 20px
+    }
+
+    /* hero */
+    .hero {
+        position: relative;
+        min-height: 320px;
+        background-image: url('img/anh container.png');
+        background-size: 100%;
+        background-position: center;
+        display: flex;
+        align-items: left;
+        background-repeat: no-repeat;
+    }
+    
+
+    .hero .overlay {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45));
+        position: absolute;
+        inset: 0
+    }
+
+    .hero .hero-inner {
+        position: absolute;
+        bottom: 20px;
+        right:20px;
+        color: #fff;
+        font-size: 15px;
+        font-weight: bold;
+        max-width: 500px;
+    }
+
+    .hero h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 34px;
+        margin: 0 0 10px
+    }
+
+    .hero p {
+        margin: 0 0 18px;
+        max-width: 680px
+    }
+
+    .btn {
+        background: var(--accent);
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 8px;
+        display: inline-block
+    }
+
+    /* features */
+    .features {
+        padding: 26px 0;
+        background: var(--muted)
+    }
+
+    .feat-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px
+    }
+
+    .feat {
+        background: transparent;
+        padding: 12px;
+        text-align: center
+    }
+
+    .icon {
+        font-size: 28px;
+        margin-bottom: 8px
+    }
+
+    /* about */
+    .about {
+        display: flex;
+        gap: 30px;
+        padding: 36px 0;
+        align-items: center
+    }
+
+    .about img {
+        width: 280px;
+        border-radius: 10px;
+        object-fit: cover
+    }
+
+    .about-content h2 {
+        font-family: 'Playfair Display', serif;
+        margin: 0 0 12px
+    }
+
+    /* categories */
+    .categories {
+        padding: 18px 0
+    }
+
+    .cat-row {
+        display: flex;
+        gap: 14px;
+        overflow: auto;
+        padding-bottom: 8px
+    }
+
+    .cat {
+        min-width: 220px;
+        background: #fff;
+        border-radius: 10px;
+        padding: 10px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+        text-align: center
+    }
+
+    .cat img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 6px
+    }
+
+    /* product grid */
+    .products {
+        padding: 30px 0
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px
+    }
+
+    .card {
+        background: #fff;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+        text-align: center
+    }
+
+    .card img {
+        width: 70%;
+        height: 200px;
+        object-fit: contain;
+        border-radius: 6px;
+        background: var(--soft)
+    }
+
+    .price {
+        color: var(--accent);
+        font-weight: 600;
+        margin-top: 8px
+    }
+
+    /* footer */
+    .footer {
+        background: #121212;
+        color: #ddd;
+        padding: 26px 0;
+        margin-top: 24px
+    }
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px
+        width: 100%;
+        height: 200px;
+    }
+
+    .footer .col h4 {
+        color: #fff;
+        margin-bottom: 8px
+    }
+
+    .footer .col p,
+    .footer .col ul {
+        font-size: 14px;
+        color: #cfcfcf
+    }
+
+    .footer .col ul {
+        list-style: none
+    }
+
+
+    /* responsive */
+    @media (max-width:1024px) {
+        .grid {
+            grid-template-columns: repeat(3, 1fr)
+        }
+
+        .feat-grid {
+            grid-template-columns: repeat(3, 1fr)
+        }
+    }
+
+    @media (max-width:800px) {
+        .about {
+            flex-direction: column;
+            text-align: center
+        }
+
+        .about img {
+            width: 100%;
+            max-width: 420px
+        }
+
+        .hero h1 {
+            font-size: 28px
+        }
+
+        .feat-grid {
+            grid-template-columns: repeat(2, 1fr)
+        }
+
+        .grid {
+            grid-template-columns: repeat(2, 1fr)
+        }
+
+        nav ul {
+            display: none
+        }
+
+        .topbar {
+            gap: 10px
+        }
+    }
+
+    @media (max-width:480px) {
+        .hero {
+            min-height: 260px
+        }
+
+        .grid {
+            grid-template-columns: 1fr
+        }
+
+        .cat {
+            min-width: 170px
+        }
+
+        .hero h1 {
+            font-size: 22px
+        }
+    }
+
+    /* small helpers */
+    h2.section {
+        font-family: 'Playfair Display', serif;
+        color: #c9b6a1;
+        margin: 18px 0 6px
+    }
+
+    .muted {
+        color: #777
+    }
+
+    .section-divider {
+        height: 1px;
+        background: #eee;
+        margin: 18px 0
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- Thanh top -->
+    <div class="top-bar">
+        <span>SANG TRỌNG - TINH TẾ - CHẤT LƯỢNG</span>
+
+        <div class="top-menu">
+            <a href="#">TRANG CHỦ</a> |
+            <a href="#">GIỚI THIỆU</a> |
+            <a href="#">SẢN PHẨM</a> |
+            <a href="#">TIN TỨC</a> |
+            <a href="#">LIÊN HỆ</a>
+        </div>
+    </div>
+
+    <!-- Khu logo + tìm kiếm -->
+    <header class="header">
+
+        <div class="logo">
+            <img src="img/logo.png" alt="" />
+            <div class="logo-text">
+                <h2>Gốm Sứ Chu Đậu</h2>
+                <span>Thế Kỷ XII – XIII</span>
+            </div>
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Bạn muốn tìm gì ?" />
+            <button>&#128269;</button>
+        </div>
+
+        <div class="hotline">
+            <span class="phone-icon">&#128222;</span>
+            <div>
+                <strong>TƯ VẤN BÁN HÀNG</strong><br>
+                <span class="phone-number">0964.124.456</span>
+            </div>
+        </div>
+
+        <div class="cart">
+            &#128722;
+        </div>
+
+    </header>
+
+    <!-- Menu chính -->
+    <nav class="main-menu">
+        <a href="#">TRANG CHỦ</a>
+        <a href="#">SẢN PHẨM</a>
+        <a href="#">GIỚI THIỆU</a>
+        <a href="#">KHÁCH HÀNG</a>
+    </nav>
+
+    <!-- JS GỘP CHUNG -->
+    <script>
+        console.log("Website Gốm Sứ Chu Đậu đã kích hoạt!");
+    </script>
+    <header>
+        <div class="container topbar">
+
+
+            </nav>
+            <div class="mobile-menu">☰</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="container hero-inner">
+            <h1>Tinh hoa gốm Việt — Từ bàn tay nghệ nhân Chu Đậu</h1>
+           
+            <a class="btn" href="#products">Xem sản phẩm</a>
+        </div>
+    </section>
+
+    <section class="features container features">
+        <div class="feat-grid">
+            <div class="feat">
+                <div class="icon">🚚</div>
+                <div class="title">Giao hàng nhanh</div>
+                <p class="muted">Hỗ trợ vận chuyển toàn quốc</p>
+            </div>
+            <div class="feat">
+                <div class="icon">🔒</div>
+                <div class="title">Thanh toán an toàn</div>
+                <p class="muted">Nhiều phương thức</p>
+            </div>
+            <div class="feat">
+                <div class="icon">📞</div>
+                <div class="title">Hỗ trợ 24/7</div>
+                <p class="muted">Tư vấn, bảo hành</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="about" class="about">
+            <img src="img/4binh chu dau.png" alt="Gốm Chu Đậu">
+            <div class="about-content">
+                <h2>Gốm Sứ Chu Đậu</h2>
+                <p class="muted">Gốm Chu Đậu — di sản gốm sứ Việt Nam từ thế kỷ XIV. Mỗi sản phẩm là sự kết hợp giữa giá
+                    trị truyền thống và nghệ thuật hiện đại, tôn vinh nét đẹp văn hóa Việt.</p>
+                <p><a class="btn" href="#products">Xem thêm</a></p>
+            </div>
+        </section>
+        <h2 class="section">Danh Mục Sản Phẩm</h2>
+        <div class="categories">
+            <div class="cat-row">
+                <div class="cat"><img src="img/binh hut loc.png" alt="">
+                    <div style="padding:8px 0;font-weight:600">Bình Hút Lộc</div>
+                </div>
+                <div class="cat"><img src="img/gom chu dau.png" alt="">
+                    <div style="padding:8px 0;font-weight:600">Gốm Chu Đậu</div>
+                </div>
+                <div class="cat"><img src="img/binh hoa.png" alt="">
+                    <div style="padding:8px 0;font-weight:600">Bình Hoa</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <h2 id="products" class="section">Sản Phẩm Mới</h2>
+        <section class="products">
+            <div class="grid">
+                <!-- product card x8 sample -->
+                <article class="card">
+                    <img src="img/anh home1.png" alt="Sản phẩm 1">
+                    <div style="padding-top:8px;font-weight:600">Bình Phúc Lộc Vẽ Vàng 24k </div>
+                    <div class="price">1.250.000₫</div>
+                </article>
+
+                <article class="card">
+                    <img src="img/anh home2.png" alt="Sản phẩm 2">
+                    <div style="padding-top:8px;font-weight:600">Bình Hút Lộc Tứ Cảnh H24</div>
+                    <div class="price">900.000₫</div>
+                </article>
+
+                <article class="card">
+                    <img src="img/anh home3.png" alt="Sản phẩm 3">
+                    <div style="padding-top:8px;font-weight:600">Bình Hút Lộc Thuận Buồm Xuôi Gió</div>
+                    <div class="price">1.800.000₫</div>
+                </article>
+
+                <article class="card">
+                    <img src="img/anh home4.png" alt="Sản phẩm 4">
+                    <div style="padding-top:8px;font-weight:600">Bình Hút Lộc Hoa Sen </div>
+                    <div class="price">2.200.000₫</div>
+                </article>
+
+                <article class="card">
+                    <img src="img/anh home5.png" alt="Sản phẩm 5">
+                    <div style="padding-top:8px;font-weight:600">bình hút lộc công đào</div>
+                    <div class="price">650.000₫</div>
+                </article>
+
+                <article class="card">
+                    <img src="img/anh home6.png" alt="Sản phẩm 6">
+                    <div style="padding-top:8px;font-weight:600">Bình Hút lộC Thần Kê</div>
+                    <div class="price">980.000₫</div>
+                </article>
+
+                <article class="card">
+                    <img src="img/anh home7.png" alt="Sản phẩm 7">
+                    <div style="padding-top:8px;font-weight:600">Bình Hút lộC Tứ Cảnh H25</div>
+                    <div class="price">1.350.000₫</div>
+                </article>
+
+                <article class="card">
+                    <img src="img/anh home8.png" alt="Sản phẩm 8">
+                    <div style="padding-top:8px;font-weight:600">Bình Hút lộC Mã Vàng</div>
+                    <div class="price">1.050.000₫</div>
+                </article>
+
+            </div>
+
+            <div style="text-align:center;margin-top:18px"><a class="btn" href="#">Xem tất cả</a></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <!-- Cột 1 -->
+                <div class="col">
+                    <h4>Về chúng tôi</h4>
+                    <p>Website chuyên cung cấp dịch vụ và thông tin chất lượng.</p>
+                </div>
+
+                <!-- Cột 2 -->
+                <div class="col">
+                    <h4>Liên hệ</h4>
+                    <ul>
+                        <li>Email: nhomdoanweb15@gmail.com</li>
+                        <li>Hotline: 0964.124.456</li>
+                        <li>Địa chỉ: tP vinh, Nghệ An</li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3 -->
+                <div class="col">
+                    <h4>Dịch vụ</h4>
+                    <ul>
+                        <li>Thiết kế web</li>
+                        <li>Lập trình ứng dụng</li>
+                        <li>Tư vấn IT</li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4 -->
+                <div class="col">
+                    <h4>Theo dõi chúng tôi</h4>
+                    <ul>
+                        <li>Facebook</li>
+                        <li>Instagram</li>
+                        <li>Youtube</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

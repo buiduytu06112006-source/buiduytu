@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gốm Sứ Chu Đậu</title>
+
+    <!-- CSS GỘP CHUNG -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .top-bar {
+            background: #5d4037;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+
+        .top-menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+
+        /* Header */
+        .header {
+            background: #f7f3e9;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 80px;
+        }
+
+        .logo-text {
+            margin-left: 10px;
+        }
+
+        .logo-text h2 {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Search bar */
+        .search-bar {
+            display: flex;
+            width: 50%;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-right: none;
+        }
+
+        .search-bar button {
+            padding: 12px 15px;
+            background: white;
+            border: 1px solid #ccc;
+            cursor: pointer;
+        }
+
+        /* Hotline */
+        .hotline {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .phone-icon {
+            font-size: 30px;
+            margin-right: 10px;
+            color: goldenrod;
+        }
+
+        .phone-number {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Cart */
+        .cart {
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        /* Main menu */
+        .main-menu {
+            background: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .main-menu a {
+            color: yellow;
+            margin: 0 25px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Thanh top -->
+    <div class="top-bar">
+        <span>SANG TRỌNG - TINH TẾ - CHẤT LƯỢNG</span>
+
+        <div class="top-menu">
+            <a href="#">TRANG CHỦ</a> |
+            <a href="#">GIỚI THIỆU</a> |
+            <a href="#">SẢN PHẨM</a> |
+            <a href="#">TIN TỨC</a> |
+            <a href="#">LIÊN HỆ</a>
+        </div>
+    </div>
+
+    <!-- Khu logo + tìm kiếm -->
+    <header class="header">
+
+        <div class="logo">
+<img src="logo.png" alt="Logo" />
+            <div class="logo-text">
+                <h2>Gốm Sứ Chu Đậu</h2>
+                <span>Thế Kỷ XII – XIII</span>
+            </div>
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Bạn muốn tìm gì ?" />
+            <button>&#128269;</button>
+        </div>
+
+        <div class="hotline">
+            <span class="phone-icon">&#128222;</span>
+            <div>
+                <strong>TƯ VẤN BÁN HÀNG</strong><br>
+                <span class="phone-number">0964.124.456</span>
+            </div>
+        </div>
+
+        <div class="cart">
+            &#128722;
+        </div>
+
+    </header>
+
+    <!-- Menu chính -->
+    <nav class="main-menu">
+        <a href="#">TRANG CHỦ</a>
+        <a href="#">SẢN PHẨM</a>
+        <a href="#">GIỚI THIỆU</a>
+        <a href="#">KHÁCH HÀNG</a>
+    </nav>
+
+    <!-- JS GỘP CHUNG -->
+    <script>
+        console.log("Website Gốm Sứ Chu Đậu đã kích hoạt!");
+    </script>
+
+</body>
+</html>
